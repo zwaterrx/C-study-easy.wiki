@@ -1,0 +1,2 @@
+Welcome to the C-study-easy wiki!
+I'm zwaterrx. I am a Chinese, born in a small town in the east. I am 13 years old now, in the second year of junior high school. I am a programming enthusiast. But because of my limited understanding ability, it is quite difficult for me to learn C++. So I know the difficulty of learning C++ from scratch. This repository provides rich annotations, all in source files. Welcome to study. Thank you.
